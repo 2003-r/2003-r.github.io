@@ -1,9 +1,48 @@
 # 2003-r.github.io
 # My Github Profile
+# Rand S. Aldadah
+
+## Computer Science & Engineering Master's Student | University Teaching Assistant | Software Engineering & Machine Learning
+
+Welcome to my GitHub!
+I am a Software Engineering graduate and Master's student in Computer Science and Engineering at the International University of Sarajevo.
+
+I have experience in software development, university teaching, machine learning research, data analysis, and network simulation.
+
+## Areas of Interest
+- Software Engineering and Backend Development
+
+- Machine Learning and Artificial Intelligence
+
+- Data Science and Algorithmic Fairness
+
+- Network Engineering and Automation
+
+- IT Infrastructure and Application Operations
+
+## Technical Skills
+
+- Programming: Python, C++, C#, JavaScript, TypeScript, SQL
+
+- Backend & Web: ASP.NET Core, Node.js, Express.js, React, REST APIs
+
+- Data & AI: Pandas, NumPy, Scikit-learn, PyTorch, SHAP, Matplotlib
+
+- Databases: SQL Server, MongoDB, Firebase
+
+- Tools: Git, GitHub, Docker, Postman, Playwright, GNS3
+
+## Research
+
+### An Applied Framework for Auditing and Mitigating Demographic Bias in Credit Scoring Models
+
+Accepted for publication, publication pending.
 
 ## Contributions
 
-### Project 1 - IUShare
+### Credit Scoring & Fairness Auditing: Machine learning, model explainability and algorithmic fairness.
+
+###  IUShare
 - https://github.com/Ilmaooo/IUShare.git
 - This project is a web application designed to facilitate collaboration among students by allowing them to share and access academic resources. Developed using React for the frontend and Firebase for the backend, it provides a user-friendly interface for logging in, registering, and uploading files.
 - Key Features:
@@ -14,7 +53,7 @@
   Search Functionality: Implemented a search bar to help users quickly find specific files based on keywords, improving navigation and user experience.
   This project not only demonstrates my skills in React and Firebase but also showcases my ability to create practical solutions that foster collaboration and resource sharing among students.
 
-### Project 2 - CulinaryConnect 
+###  CulinaryConnect 
  - Back-end - https://github.com/2003-r/CulinaryConnect_Backend.git
  - Front-end - https://github.com/elidaarnaut/CulinaryConnect-frontend.git
  - Description:
@@ -48,7 +87,7 @@
   
   This project highlights my expertise in Node.js, Express.js, React, JWT-based authentication, security best practices, and containerization using Docker, showcasing my ability to build secure, scalable, and user-friendly web applications.
 
-### Project 3 - MyFood-Master
+###  MyFood-Master
 - https://github.com/2003-r/MyFood-Master.git
 - Description:
   This project is an extension of an ASP.NET Web API initially developed to manage food items, allowing users to GET, POST, PUT, PATCH, and DELETE food items. As part of an assignment for the Developing Interactive Web Applications course, additional authentication features were implemented, including user registration and login functionality secured by JWT (JSON Web Token) authentication.
@@ -78,7 +117,7 @@
     Returns 500 Internal Server Error if there is an issue creating the user.
   This project demonstrates my ability to integrate authentication mechanisms into an existing API, using ASP.NET Core, JWT, and best practices for security like password hashing and status code handling for various outcomes.
 
-### Project 4 - Testing-project - 
+### Testing-project - 
 Automated Search Functionality Testing with Playwright
 - https://github.com/Ilmaooo/testing-project.git
 - Description:
@@ -108,7 +147,7 @@ Separate test files were created to handle valid and invalid search cases:
   searchvalidinput.spec.ts: Verifies the application's handling of valid search queries.
   This project demonstrates my proficiency in using Playwright for end-to-end testing, employing the Page Object Model to maintain clean, reusable, and modular test code. It also showcases my ability to automate UI testing and ensure the reliability of web applications.
 
-### Project 5 - API-Weather-app
+###  API-Weather-app
  - https://github.com/2003-r/API-Weather-app.git
  - Project Title: Weather App RESTful API
  - Description:
@@ -119,7 +158,7 @@ Separate test files were created to handle valid and invalid search cases:
     Historical Weather: Fetches historical weather data for a city based on city ID, start, and end dates.
     
   The API implements basic authentication , allowing users to register and log in. Weather data is cached for 5 minutes to improve performance, and error handling is in place for invalid city requests. The API was thoroughly tested using Postman, and endpoints return JSON data with appropriate status codes (e.g., 200 for success, 400 for bad requests).
-  ### Project 6 - Advanced Calculator
+  ###  Advanced Calculator
   - Project Title: Advanced Calculator with Memory and Error Handling
   - https://github.com/2003-r/Advanced-Calculator.git
   - Description:
@@ -129,3 +168,6 @@ Separate test files were created to handle valid and invalid search cases:
   Exponentiation: Computes powers (x^n) without using built-in functions, implemented with loops.
   Square Root Calculation: Calculates square roots.
   The calculator allows users to chain operations, retrieve previously saved results, and handle incorrect inputs gracefully without terminating the program. It includes memory functionality where users can save results and retrieve or list them for further use. The project was implemented in Python, JavaScript, and C#, demonstrating cross-language proficiency.
+
+
+  ### Network Automation & High Availability: GNS3, Python and automated network monitoring (in development).
